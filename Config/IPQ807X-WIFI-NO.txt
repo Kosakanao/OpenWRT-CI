@@ -13,3 +13,10 @@ CONFIG_PACKAGE_ath11k-firmware-ipq8074=n
 CONFIG_PACKAGE_ath11k-firmware-ipq8074-ddwrt=n
 CONFIG_PACKAGE_ath11k-firmware-qcn9074=n
 CONFIG_PACKAGE_ath11k-firmware-qcn9074-ddwrt=n
+#禁用热点/WiFi管理组件
+CONFIG_PACKAGE_wpad-openssl=n
+CONFIG_PACKAGE_wpad-basic-mbedtls=n
+CONFIG_PACKAGE_wpad-basic-wolfssl=n
+CONFIG_PACKAGE_hostapd=n
+CONFIG_PACKAGE_hostapd-common=n
+CONFIG_PACKAGE_wifi-scripts=n
